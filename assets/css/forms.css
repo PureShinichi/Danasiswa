@@ -1,0 +1,35 @@
+/* application forms */
+
+.form-label {
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 8px;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: none;
+    background-color: #454d55 !important;
+}
+
+.form-section {
+    background-color: #343a40;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid #444;
+}
+
+.btn-submit {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}

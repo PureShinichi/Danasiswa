@@ -1,0 +1,133 @@
+/* ims566 project - basic css stuff */
+
+:root {
+    /* main colors for the theme */
+    --primary: #007bff;
+    /* primary blue */
+    --success: #28a745;
+    /* Standard Green */
+    --danger: #dc3545;
+    /* Standard Red */
+    --warning: #ffc107;
+    /* error color */
+    --white: #ffffff;
+    --black: #000000;
+    --gray: #6c757d;
+    --light-gray: #f8f9fa;
+    --dark-bg: #212529;
+    /* dark background for body */
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    /* use normal system fonts */
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.text-success {
+    color: var(--success) !important;
+}
+
+.text-danger {
+    color: var(--danger) !important;
+}
+
+.text-warning {
+    color: var(--warning) !important;
+}
+
+.text-white {
+    color: var(--white) !important;
+}
+
+/* Navbar and navigation styling */
+.navbar {
+    background-color: #343a40 !important;
+    border-bottom: 2px solid var(--primary);
+}
+
+.navbar-brand {
+    font-weight: 900;
+    font-size: 24px;
+    color: var(--white) !important;
+}
+
+.navbar-brand span {
+    color: var(--primary);
+}
+
+.nav-link {
+    color: #cccccc !important;
+}
+
+.nav-link:hover {
+    color: var(--white) !important;
+}
+
+.card {
+    background-color: #2c3034;
+    border: 1px solid #454d55;
+    border-radius: 8px;
+    /* make cards look bit rounded */
+    margin-bottom: 20px;
+}
+
+.form-control,
+.form-select {
+    background-color: #3b4148;
+    border: 1px solid #495057;
+    color: white !important;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+    font-weight: bold;
+}
+
+/* Specific buttons */
+.btn-premium {
+    background-color: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-premium:hover {
+    background-color: #0056b3;
+}
+
+/* Table styles */
+.table {
+    background-color: #2c3034;
+    color: white;
+}
+
+.table thead th {
+    border-bottom: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+/* Footer */
+footer {
+    background-color: #1a1e21;
+    color: #adb5bd;
+    padding: 40px 0;
+    border-top: 1px solid #343a40;
+}

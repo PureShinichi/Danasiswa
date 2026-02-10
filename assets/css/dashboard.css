@@ -1,0 +1,35 @@
+/* admin dashboard styling bits */
+
+.dashboard-hero {
+    padding: 60px 0;
+    background-color: #1a1e21;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #343a40;
+}
+
+.dashboard-card {
+    background-color: #2c3034;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #444;
+    height: 100%;
+}
+
+.dashboard-card .icon {
+    font-size: 32px;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.dashboard-card .title {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.table-container {
+    background-color: #2c3034;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #444;
+}
